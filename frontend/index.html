@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stroke Risk Predictor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1>Stroke Risk Prediction</h1>
+        <p>Enter patient details below to get stroke risk prediction.</p>
+
+        <form id="strokeForm">
+
+            <label>Gender</label>
+            <select name="gender">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Age</label>
+            <input type="number" name="age" step="0.1" required />
+
+            <label>Hypertension</label>
+            <select name="hypertension">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label>Heart Disease</label>
+            <select name="heart_disease">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label>Ever Married</label>
+            <select name="ever_married">
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+
+            <label>Work Type</label>
+            <select name="work_type">
+                <option value="Private">Private</option>
+                <option value="Self-employed">Self-employed</option>
+                <option value="Govt_job">Govt Job</option>
+                <option value="children">Children</option>
+                <option value="Never_worked">Never Worked</option>
+            </select>
+
+            <label>Residence Type</label>
+            <select name="Residence_type">
+                <option value="Urban">Urban</option>
+                <option value="Rural">Rural</option>
+            </select>
+
+            <label>Avg Glucose Level</label>
+            <input type="number" name="avg_glucose_level" step="0.1" required />
+
+            <label>BMI</label>
+            <input type="number" name="bmi" step="0.1" required />
+
+            <label>Smoking Status</label>
+            <select name="smoking_status">
+                <option value="never smoked">Never Smoked</option>
+                <option value="formerly smoked">Formerly Smoked</option>
+                <option value="smokes">Smokes</option>
+                <option value="Unknown">Unknown</option>
+            </select>
+
+            <button type="submit">Predict Stroke Risk</button>
+        </form>
+
+        <div id="resultBox" class="hidden"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
