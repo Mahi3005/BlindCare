@@ -1,0 +1,48 @@
+{
+  "classification_report": {
+    "0": {
+      "precision": 0.9879101899827288,
+      "recall": 0.588477366255144,
+      "f1-score": 0.7375886524822695,
+      "support": 972.0
+    },
+    "1": {
+      "precision": 0.09706546275395034,
+      "recall": 0.86,
+      "f1-score": 0.1744421906693712,
+      "support": 50.0
+    },
+    "accuracy": 0.601761252446184,
+    "macro avg": {
+      "precision": 0.5424878263683396,
+      "recall": 0.724238683127572,
+      "f1-score": 0.4560154215758203,
+      "support": 1022.0
+    },
+    "weighted avg": {
+      "precision": 0.9443267884549021,
+      "recall": 0.601761252446184,
+      "f1-score": 0.710037455720386,
+      "support": 1022.0
+    }
+  },
+  "recall_pos": 0.86,
+  "roc_auc": 0.8267592592592592,
+  "threshold_tuning": {
+    "chosen_threshold": 0.2774846851825714,
+    "recall_at_threshold": 0.975,
+    "precision_at_threshold": 0.10025706940874037,
+    "f1_at_threshold": 0.18181818181818182
+  },
+  "selected_model_meta": {
+    "best_model": "xgb",
+    "cv_recall": 0.8,
+    "params": {
+      "classifier__subsample": 0.8,
+      "classifier__n_estimators": 200,
+      "classifier__max_depth": 3,
+      "classifier__learning_rate": 0.01,
+      "classifier__colsample_bytree": 0.8
+    }
+  }
+}
